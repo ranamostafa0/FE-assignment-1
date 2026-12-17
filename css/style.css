@@ -1,0 +1,231 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  background-color: azure;
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.card {
+  width: 100%;
+  padding: 20px 30px;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+.card h2 {
+  margin-bottom: 10px;
+  color: #18487b;
+}
+
+.card hr {
+  opacity: 0.3;
+  margin-bottom: 10px;
+}
+
+/* -------------------header section----------------------- */
+#header-section {
+  padding: 10px;
+}
+
+.header-card {
+  background-color: #18487b;
+  color: white;
+  text-align: center;
+}
+
+.header-card h1 {
+  margin-bottom: 10px;
+}
+
+.header-card p {
+  margin-bottom: 15px;
+  color: #d1dce8;
+}
+
+.header-card .links {
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  gap: 10px;
+}
+
+.header-card .links button {
+  color: white;
+  border: none;
+  border-radius: 15px;
+  padding: 8px 12px;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* -------------------about section----------------------- */
+.about-card {
+  background-color: white;
+  text-align: left;
+}
+
+.about-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 20px;
+}
+
+.about-content img {
+  width: 15%;
+  border-radius: 50%;
+}
+
+.description p {
+  margin-bottom: 15px;
+  color: black;
+}
+
+.description .intro {
+  font-size: large;
+}
+
+.description span {
+  font-weight: bold;
+  color: #18487b;
+}
+
+.description button {
+  background-color: #18487b;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+}
+
+/* -------------------skills section----------------------- */
+.skills-card {
+  background-color: white;
+  text-align: left;
+}
+
+.skills-card h3 {
+  color: #4d98e8;
+}
+.skills-list {
+  display: flex;
+  justify-content: start;
+  gap: 20px;
+  padding: 20px 15px;
+}
+
+.skills-item {
+  color: black;
+  border: none;
+  border-radius: 15px;
+  padding: 10px;
+  padding-bottom: 20px;
+  background-color: #f4f8fb;
+}
+
+.skills-item h3,
+p {
+  padding: 10px;
+}
+
+/* -------------------experience section----------------------- */
+
+.experience-card {
+  background-color: white;
+  text-align: left;
+}
+
+.experience-item {
+  color: black;
+  background-color: #f4f8fb;
+
+  border: none;
+  border-left: 4px solid #2879bd;
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 20px;
+}
+
+.experience-item .item-content {
+  display: flex;
+  gap: 30px;
+}
+
+.experience-item .item-content img {
+  width: 80px;
+  height: 60px;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.experience-item .item-content .item-info h3 {
+  color: black;
+  margin-bottom: 15px;
+}
+
+.experience-item .item-content .item-info h4 {
+  color: #1172da;
+  margin-bottom: 15px;
+}
+
+.experience-item .item-content .item-info p {
+  padding: 0;
+  margin-bottom: 15px;
+}
+
+/* -------------------contact section----------------------- */
+
+.contact-card {
+  background-color: #18487b;
+  color: white;
+  text-align: left;
+}
+
+.contact-card h2 {
+  color: white;
+}
+
+.contact-card p {
+  color: #f3f3f3;
+  padding: 10px 0;
+}
+
+.contact-card .links {
+  display: flex;
+  padding: 10px 0 15px;
+  gap: 10px;
+}
+
+.contact-card .links button {
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 8px 12px;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* -------------------footer section----------------------- */
+.footer-card {
+  background-color: #05213e;
+  color: white;
+  text-align: center;
+}
+
+.footer-card p {
+  font-size: 13px;
+}
+
+.footer-card p span {
+  color: #67a5e6;
+  font-weight: 700;
+}
